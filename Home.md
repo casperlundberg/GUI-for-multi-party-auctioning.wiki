@@ -11,8 +11,4 @@ Important notice is that this repository is only a Graphical User Interface(GUI)
 Below is a video showing what's possible to do in version 2.0 in the GUI. This version is in alpha and still quite buggy and is **NOT** connected to the API yet. However, one can do a lot of testing from the pre-generated json-strings that represents future API responses.
 
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=oMwTkkmk88Y
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="https://img.youtube.com/vi/oMwTkkmk88Y/0.jpg" width="240" height="180" border="10" /></a>
-
 [![Navigating version 2.0](https://img.youtube.com/vi/oMwTkkmk88Y/0.jpg)](https://www.youtube.com/watch?v=oMwTkkmk88Y)
