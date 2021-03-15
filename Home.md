@@ -10,10 +10,4 @@ Important notice is that this repository is only a Graphical User Interface(GUI)
 ## Navigating the GUI
 Below is a video showing what's possible to do in version 2.0 in the GUI. This version is in alpha and still quite buggy and is **NOT** connected to the API yet. However, one can do a lot of testing from the pre-generated json-strings that represents future API responses.
 
-<figure class="video_container">
-  <iframe src="https://drive.google.com/file/d/0B6m34D8cFdpMZndKTlBRU0tmczg/preview" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-
-<video width="320" height="240" controls>
-  <source src="video.mov" type="video/mp4">
-</video>
+[![Navigating version 2.0](https://img.youtube.com/vi/oMwTkkmk88Y/0.jpg)](https://www.youtube.com/watch?v=oMwTkkmk88Y)
